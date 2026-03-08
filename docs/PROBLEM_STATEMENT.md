@@ -47,12 +47,17 @@ During severe weather events, emergency lines are flooded with
 infrastructure reports such as fallen trees and flooding, overwhelming
 dispatch systems.
 
-### Blight-Driven Crime
+### Guardian Grid
 
 Vacant and abandoned properties often attract illegal activity, but city
 enforcement teams lack contextual intelligence to identify which
 locations pose the highest risk.
 
+### Intercept AI (Predictive Officer Routing)
+
+RapidIntel introduces a predictive response capability that analyzes
+incident reports and historical movement patterns to guide police units
+toward likely suspect escape paths.
 
 ------------------------------------------------------------------------
 
