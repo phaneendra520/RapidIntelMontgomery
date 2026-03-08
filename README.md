@@ -14,15 +14,6 @@ An advanced, AI-powered emergency dispatch dashboard designed to modernize 911 c
 - **Surge Protection:** During high call volumes, non-emergency calls are diverted to an AI agent or a 311 service, freeing up human operators for true emergencies.
 - **Baseline vs. Smart Switch Comparison:** Visualizes the traditional 911 flow (100% load on human operators) against the Smart Switch flow, demonstrating the efficiency and load reduction provided by AI diversion.
 
-### 3. Call History & Analytics
-- **Comprehensive Call Log:** Maintains a history of all processed calls, including transcripts, AI summaries, and triage outcomes.
-- **Performance Metrics:** Tracks key statistics such as total calls processed, diversion rates (Standard and Crisis), and average response times.
-- **Detailed Call View:** Allows operators to review past calls, listen to audio recordings, and read detailed AI-generated summaries and action plans.
-
-### 4. Live Incident Map
-- **Geospatial Tracking:** Visualizes the location of incoming calls on an interactive map.
-- **Incident Clustering:** Groups nearby incidents to help operators identify potential large-scale emergencies or localized events.
-
 ## Bright Data Integration
 
 The 911 AI Dispatch System utilizes Bright Data for seamless data extraction and integration, specifically within the Rapid Intel feature.
