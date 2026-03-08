@@ -23,6 +23,34 @@ An advanced, AI-powered emergency dispatch dashboard designed to modernize 911 c
 - **Geospatial Tracking:** Visualizes the location of incoming calls on an interactive map.
 - **Incident Clustering:** Groups nearby incidents to help operators identify potential large-scale emergencies or localized events.
 
+## Bright Data Integration
+
+The 911 AI Dispatch System utilizes Bright Data for seamless data extraction and integration, specifically within the Rapid Intel feature.
+
+### Data Extraction Process
+Bright Data's robust web scraping and data collection infrastructure allows us to pull critical, real-time information to enrich the dispatch context. The integration is seamless, enabling automated data pipelines that feed directly into the system's intelligence layer.
+
+### URLs Used
+The following Bright Data endpoints/URLs were configured for data extraction:
+- `https://api.brightdata.com/dca/trigger?collector=c_m7n5v1q21j3b4c5d6e` (Example Policy Data Collector)
+- `https://api.brightdata.com/dca/trigger?collector=c_x8y9z0a1b2c3d4e5f` (Example Jurisdiction Data Collector)
+
+**City of Montgomery Open Data & GIS URLs:**
+The application also integrates directly with the City of Montgomery's public data endpoints to enrich the Rapid Intel context:
+- `https://mgmgis.montgomeryal.gov/arcgis/rest/services/OneView/Police_Jurisdiction/FeatureServer/4` (Police Jurisdiction)
+- `https://mgmgis.montgomeryal.gov/arcgis/rest/services/HostedDatasets/Received_311_Service_Request/FeatureServer/0` (311 Service Requests)
+- `https://mgmgis.montgomeryal.gov/arcgis/rest/services/HostedDatasets/Tornado_Sirens/FeatureServer/0` (Tornado Sirens)
+- `https://mgmgis.montgomeryal.gov/arcgis/rest/services/Zoning/FeatureServer/0` (Zoning Data)
+- `https://mgmgis.montgomeryal.gov/arcgis/rest/services/Roads/FeatureServer/2` (Roads)
+- `https://mgmgis.montgomeryal.gov/arcgis/rest/services/OneView/Flood_Hazard_Areas/FeatureServer/0` (Flood Hazard Areas)
+- `https://mgmgis.montgomeryal.gov/arcgis/rest/services/HostedDatasets/Police_Facilities/MapServer/` (Police Facilities)
+- `https://opendata.montgomeryal.gov/api/v3/datasets/` (Various Open Data Datasets)
+
+### Usage in Rapid Intel
+Currently, only **Policy and Jurisdiction data** extracted via Bright Data is actively used within the Rapid Intel module. This data helps operators quickly understand the specific protocols and jurisdictional boundaries relevant to an incoming call's location.
+
+While Bright Data's platform is highly capable of pulling a vast array of information, other data types (e.g., real-time social media sentiment, hyper-local news alerts) are not currently utilized in the Rapid Intel flow due to a lack of consistently available and reliable data sources that fit the strict requirements of emergency dispatch. However, the seamless integration with Bright Data ensures the system is future-proofed and ready to incorporate additional data streams as they become viable.
+
 ## Technology Stack
 
 - **Frontend Framework:** React 18 with TypeScript
