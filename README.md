@@ -1,4 +1,4 @@
-# 911 AI Dispatch System
+# 911 Smart Switch & Rapid Intel AI Dispatch System
 
 An advanced, AI-powered emergency dispatch dashboard designed to modernize 911 call centers. This application provides real-time call monitoring, AI-driven triage, and intelligent routing to manage high call volumes effectively and ensure critical emergencies receive immediate human attention.
 
