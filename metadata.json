@@ -1,0 +1,7 @@
+{
+  "name": "RapidIntel",
+  "description": "AI-powered public safety intelligence platform for emergency triage, risk detection, and predictive routing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #0A0A0A;
+  --color-brand-accent: #10B981; /* Emerald */
+  --color-brand-danger: #EF4444; /* Red */
+  --color-brand-warning: #F59E0B; /* Amber */
+}
+
+@layer base {
+  body {
+    @apply bg-[#0A0A0B] text-gray-300 font-sans;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-[#1A1D23]/80 backdrop-blur-md border border-gray-800 shadow-xl rounded-2xl;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #4b5563;
+  }
+  
+  .btn-primary {
+    @apply px-4 py-2 bg-emerald-600 text-white rounded-xl hover:bg-emerald-500 transition-all active:scale-95 disabled:opacity-50;
+  }
+
+  .control-panel {
+    @apply bg-[#0F1115] text-gray-300;
+  }
+  
+  .control-card {
+    @apply bg-[#1A1D23] border border-gray-800 rounded-lg shadow-lg overflow-hidden;
+  }
+
+  .control-header {
+    @apply bg-[#252932] px-3 py-2 border-b border-gray-800 flex items-center justify-between;
+  }
+
+  .control-label {
+    @apply text-[10px] uppercase tracking-widest font-bold text-gray-500;
+  }
+
+  .control-value {
+    @apply font-mono text-xs text-gray-200;
+  }
+}
